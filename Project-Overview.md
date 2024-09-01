@@ -22,11 +22,9 @@ TBD: Mention the new content you plan to cover with your assignment, separating 
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
-Yocto repository for building an image: https://github.com/vilmursss/yocto-raspi3-project
+Yocto repository for building the image: https://github.com/vilmursss/yocto-raspi3-project
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Device driver for controlling LEDs: https://github.com/vilmursss/led-control-device-driver
 
 # Group Overview
 TBD: Fill in this section for group projects, delete it for individual projects
@@ -35,4 +33,4 @@ TBD: Fill in this section for group projects, delete it for individual projects
 TBD: list members. List high level role in the project for each member
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/users/vilmursss/projects/1/
