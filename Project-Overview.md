@@ -1,6 +1,8 @@
 # Overview
 Idea of the project is to connect Raspberry PI3 I/O ports to 3 different LEDs and control those using dedicated device driver.
 
+![final-project](https://github.com/user-attachments/assets/65bd4729-44d7-443b-a02f-472104ab523e)
+
 # Target Build System
 Target build will be built using Yocto.
 
