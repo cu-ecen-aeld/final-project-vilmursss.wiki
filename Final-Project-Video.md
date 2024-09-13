@@ -2,7 +2,7 @@
 This page provide's an overview of vilmursss contribution to the AESD Final Project
 
 ## Video Outline
-See: 
+See: https://github.com/cu-ecen-aeld/final-project-vilmursss/blob/main/final_project.mp4
 
 ## The video demonstrates:
 - How Yocto build allows user to connect to raspberry using SSH: https://github.com/vilmursss/yocto-raspi3-project
