@@ -7,7 +7,7 @@ See:
 ## The video demonstrates:
 - How Yocto build allows user to connect to raspberry using SSH: https://github.com/vilmursss/yocto-raspi3-project
 - How to set LEDs on/off/blink through the user space script
-- How Kernel device driver writes to correct registers so that GPIOs are set to outputs, thus LEds can be controlled
+- How Kernel device driver writes to correct registers so that GPIOs are set to outputs, thus LEds can be controlled, see: https://github.com/vilmursss/led-control-device-driver
 
 ## Lessons Learned
 The most important topics I learned from this project were:
