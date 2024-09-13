@@ -31,3 +31,6 @@ vilmursss solo project
 
 # Schedule Page
 https://github.com/users/vilmursss/projects/1/
+
+# Final project video
+https://github.com/cu-ecen-aeld/final-project-vilmursss/wiki/Final-Project-Video
